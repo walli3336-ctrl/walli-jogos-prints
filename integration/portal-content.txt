@@ -1,0 +1,43 @@
+<div id="walli-jogos-portal">
+  <header class="wj-hero">
+    <span class="wj-kicker">Jogos e quizzes originais</span>
+    <h1>Entre nos universos de Walli Silva</h1>
+    <p class="wj-lead">Crie personagens, explore mundos e descubra qual história combina com você. Escolha seu próximo jogo ou faça um quiz — tudo em um só lugar.</p>
+    <nav class="wj-jump" aria-label="Ir para uma seção">
+      <a href="#wj-jogos">🎮 <span>Ver jogos</span></a>
+      <a href="#wj-quizzes">✨ <span>Fazer quizzes</span></a>
+    </nav>
+  </header>
+  <nav class="wj-filters" aria-label="Filtrar experiências">
+    <button class="wj-filter" type="button" data-filter="todos" aria-pressed="true">Tudo</button>
+    <button class="wj-filter" type="button" data-filter="jogo" aria-pressed="false">🎮 Jogos</button>
+    <button class="wj-filter" type="button" data-filter="quiz" aria-pressed="false">✨ Quizzes</button>
+  </nav>
+
+  <main>
+    <section class="wj-section" id="wj-jogos" aria-labelledby="wj-jogos-title">
+      <div class="wj-section-head"><div><h2 id="wj-jogos-title">🎮 Jogos para explorar</h2><p>Simulação, aventura e exploração — escolha um mundo e comece a jogar.</p></div><span class="wj-count">6 jogos · capturas dos seis universos</span></div>
+      <div class="wj-grid" id="wj-grid-jogos">
+        <article class="wj-card" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-monifeys.svg" alt="Captura real do Cômodoverso dos Monifeys: criação do guardião e prévia do mundo" loading="lazy"><span class="wj-label">Simulador social</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Foflus, Loflus e Woflus</div><h3>Cômodoverso dos Monifeys</h3><p>Crie seu guardião, visite lugares e cumpra missões pelos mundos dos Monifeys.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/comodoverso-dos-monifeys.html" target="_blank" rel="noopener">Jogar Monifeys <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-coelhos.svg" alt="Captura real do Cômodoverso dos Super Coelhos com os cinco heróis" loading="lazy"><span class="wj-label">Aventura</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Agência Coelha</div><h3>Cômodoverso dos Super Coelhos</h3><p>Crie seu coelho, escolha o modo de jogo e conheça a Agência Coelha em uma aventura cheia de missões.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/comodoverso-dos-super-coelhos.html" target="_blank" rel="noopener">Jogar Super Coelhos <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-cidade.svg" alt="Captura real da tela de criação de morador de Cidade Livre" loading="lazy"><span class="wj-label">Exploração</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Cidade aberta</div><h3>Cômodoverso Cidade Livre</h3><p>Crie seu morador, caminhe ou dirija, faça missões e visite os lugares da cidade aberta.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/comodoverso-cidade-livre-jogo-interativo.html" target="_blank" rel="noopener">Jogar Cidade Livre <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-dinossauros.svg" alt="Captura real do jogo Dinossauros: aldeia e personagens em um mundo pré-histórico" loading="lazy"><span class="wj-label">Simulação · natureza</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Dinossauros</div><h3>Cômodoverso dos Dinossauros</h3><p>Explore a aldeia, encontre personagens e descubra as histórias que acontecem neste mundo.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/comodoverso-dos-dinossauros.html" target="_blank" rel="noopener">Jogar Dinossauros <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-nocturna.svg" alt="Captura real do Cômodoverso de Nocturna" loading="lazy"><span class="wj-label">Fantasia · simulação</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Nocturna</div><h3>Nocturna — Cômodoverso</h3><p>Crie seu personagem e entre no universo de Nocturna.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/nocturna-comodoverso-de-nocturna.html" target="_blank" rel="noopener">Jogar Nocturna <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card wj-upcoming" data-kind="jogo"><div class="wj-shot"><img src="https://raw.githubusercontent.com/walli3336-ctrl/walli-jogos-prints/main/images/print-mar.svg" alt="Captura real do jogo Mar; link oficial ainda não fornecido" loading="lazy"><span class="wj-label">Em publicação</span></div><div class="wj-card-body"><div class="wj-meta">Cômodoverso · Mar</div><h3>Mar</h3><p>Explore o mundo do mar e conheça seus personagens neste cômodoverso.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/comodoverso-do-mar.html" target="_blank" rel="noopener">Jogar Mar <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+    </section>
+
+    <section class="wj-section" id="wj-quizzes" aria-labelledby="wj-quizzes-title">
+      <div class="wj-section-head"><div><h2 id="wj-quizzes-title">✨ Quizzes para descobrir</h2><p>Responda às perguntas e encontre um personagem ou universo para conhecer.</p></div><span class="wj-count">2 quizzes disponíveis</span></div>
+      <div class="wj-grid">
+        <article class="wj-card wj-quiz" data-kind="quiz"><div class="wj-shot" aria-hidden="true"><span class="wj-symbol">❄️</span><span class="wj-label">Personalidade</span></div><div class="wj-card-body"><div class="wj-meta">Quiz · Polo Norte Sombrio</div><h3>Qual habitante do Polo Norte Sombrio você é?</h3><p>Responda ao quiz inspirado em <em>Como me Apaixonei pelo Elfo</em> e descubra qual personagem combina mais com você.</p><a class="wj-cta" href="https://www.wallisilva.com.br/p/quiz-polo-norte-sombrio.html" target="_blank" rel="noopener">Fazer o quiz <span aria-hidden="true">↗</span></a></div></article>
+        <article class="wj-card wj-quiz" data-kind="quiz"><div class="wj-shot" aria-hidden="true"><span class="wj-symbol">📚</span><span class="wj-label">Quiz literário</span></div><div class="wj-card-body"><div class="wj-meta">Quiz · universos literários</div><h3>Qual universo combina com você?</h3><p>Faça suas escolhas e encontre uma história para conhecer entre fantasia, magia, vampiros e aventura.</p><a class="wj-cta" href="https://www.wallisilva.com.br/#quiz-literario" target="_blank" rel="noopener">Descobrir minha história <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+    </section>
+    <p class="wj-note">Os seis jogos e os dois quizzes abrem nas páginas originais. As capturas exibidas são imagens reais dos jogos, hospedadas publicamente em formato otimizado.</p>
+  </main>
+  <footer class="wj-foot">Jogos e quizzes inspirados nas histórias de Walli Silva.</footer>
+</div>
+<script>
+(function(){var root=document.getElementById('walli-jogos-portal');if(!root)return;var buttons=root.querySelectorAll('.wj-filter');var cards=root.querySelectorAll('.wj-card[data-kind]');var games=root.querySelector('#wj-jogos');var quizzes=root.querySelector('#wj-quizzes');buttons.forEach(function(button){button.addEventListener('click',function(){var filter=button.getAttribute('data-filter');buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});cards.forEach(function(card){var kinds=(card.getAttribute('data-kind')||'').split(/\s+/);card.hidden=filter!=='todos'&&!kinds.includes(filter);});if(games)games.hidden=filter==='quiz';if(quizzes)quizzes.hidden=filter==='jogo';});});})();
+</script>
