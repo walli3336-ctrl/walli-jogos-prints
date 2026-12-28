@@ -1,0 +1,1 @@
+Official page backup captured 2026-12-28. Source: https://www.wallisilva.com.br/p/jogos-do-walli.html. Original HTML: 70504 bytes; SHA-256: c260fa2c6a6e6099a15a821282b2d3c611038ac339b79abb52bdb03f62580da9. Storage: concatenate part-00.b64 through part-08.b64, Base64-decode, then gunzip. Recovered bytes were verified against the SHA-256.
