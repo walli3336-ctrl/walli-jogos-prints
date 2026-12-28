@@ -1,0 +1,6 @@
+Blogger page backup before portal update
+Page ID: 7388018256317556796
+Blog ID: 4594936959524771125
+HTML original bytes: 17549
+SHA-256 original: b5a112de1d058741378af1668b863290b753f4758092a5e0d72893cdcda73ea5
+Recovery: base64-decode the .b64 file, gzip-decompress, save as HTML, then restore the content in Blogger page editor.
